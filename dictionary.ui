@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>562</width>
+    <height>378</height>
+   </rect>
+  </property>
+  <property name="cursor">
+   <cursorShape>ArrowCursor</cursorShape>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">    background-color: #eff9fc;
+    border-radius: 12px;</string>
+  </property>
+  <widget class="QPushButton" name="token1">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>80</y>
+     <width>161</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="cursor">
+    <cursorShape>ArrowCursor</cursorShape>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">    QPushButton {
+		color: #facc15;
+        background-color: #3b82f6;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 6px 20px;
+    }
+    QPushButton:hover {
+        background-color: #60a5fa;
+    }</string>
+   </property>
+   <property name="text">
+    <string>ĂN</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="token2">
+   <property name="geometry">
+    <rect>
+     <x>200</x>
+     <y>80</y>
+     <width>161</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">    QPushButton {
+		color: #facc15;
+        background-color: #3b82f6;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 6px 20px;
+    }
+    QPushButton:hover {
+        background-color: #60a5fa;
+    }</string>
+   </property>
+   <property name="text">
+    <string>MẸ/MÁ</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="token3">
+   <property name="geometry">
+    <rect>
+     <x>390</x>
+     <y>80</y>
+     <width>161</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">    QPushButton {
+		color: #facc15;
+        background-color: #3b82f6;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 6px 20px;
+    }
+    QPushButton:hover {
+        background-color: #60a5fa;
+    }</string>
+   </property>
+   <property name="text">
+    <string>BỐ/BA</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="token6">
+   <property name="geometry">
+    <rect>
+     <x>390</x>
+     <y>140</y>
+     <width>161</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">    QPushButton {
+		color: #facc15;
+        background-color: #3b82f6;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 6px 20px;
+    }
+    QPushButton:hover {
+        background-color: #cce4f3;
+    }</string>
+   </property>
+   <property name="text">
+    <string>CHẠY</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="token5">
+   <property name="geometry">
+    <rect>
+     <x>200</x>
+     <y>140</y>
+     <width>161</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">    QPushButton {
+		color: #facc15;
+        background-color: #3b82f6;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 6px 20px;
+    }
+    QPushButton:hover {
+        background-color: #60a5fa;
+    }</string>
+   </property>
+   <property name="text">
+    <string>VUI</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="token4">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>140</y>
+     <width>161</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">    QPushButton {
+		color: #facc15;
+        background-color: #3b82f6;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 6px 20px;
+    }
+    QPushButton:hover {
+        background-color: #60a5fa;
+    }</string>
+   </property>
+   <property name="text">
+    <string>BUỒN</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="token9">
+   <property name="geometry">
+    <rect>
+     <x>390</x>
+     <y>200</y>
+     <width>161</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">    QPushButton {
+		color: #facc15;
+        background-color: #3b82f6;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 6px 20px;
+    }
+    QPushButton:hover {
+        background-color: #cce4f3;
+    }</string>
+   </property>
+   <property name="text">
+    <string>NGỒI</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="token10">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>260</y>
+     <width>161</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">    QPushButton {
+		color: #facc15;
+        background-color: #3b82f6;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 6px 20px;
+    }
+    QPushButton:hover {
+        background-color: #60a5fa;
+    }</string>
+   </property>
+   <property name="text">
+    <string>NGỦ</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="dictionary_9">
+   <property name="geometry">
+    <rect>
+     <x>390</x>
+     <y>260</y>
+     <width>161</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">    QPushButton {
+		color: #facc15;
+        background-color: #3b82f6;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 6px 20px;
+    }
+    QPushButton:hover {
+        background-color: #cce4f3;
+    }</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="token7">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>200</y>
+     <width>161</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">    QPushButton {
+		color: #facc15;
+        background-color: #3b82f6;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 6px 20px;
+    }
+    QPushButton:hover {
+        background-color: #60a5fa;
+    }</string>
+   </property>
+   <property name="text">
+    <string>CƯỜI</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="token8">
+   <property name="geometry">
+    <rect>
+     <x>200</x>
+     <y>200</y>
+     <width>161</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">    QPushButton {
+		color: #facc15;
+        background-color: #3b82f6;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 6px 20px;
+    }
+    QPushButton:hover {
+        background-color: #cce4f3;
+    }</string>
+   </property>
+   <property name="text">
+    <string>LẠNH</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="token11">
+   <property name="geometry">
+    <rect>
+     <x>200</x>
+     <y>260</y>
+     <width>161</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">    QPushButton {
+		color: #facc15;
+        background-color: #3b82f6;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 6px 20px;
+    }
+    QPushButton:hover {
+        background-color: #cce4f3;
+    }</string>
+   </property>
+   <property name="text">
+    <string>NÓI</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="dictionary_13">
+   <property name="geometry">
+    <rect>
+     <x>390</x>
+     <y>320</y>
+     <width>161</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">    QPushButton {
+		color: #facc15;
+        background-color: #3b82f6;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 6px 20px;
+    }
+    QPushButton:hover {
+        background-color: #cce4f3;
+    }</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="dictionary_14">
+   <property name="geometry">
+    <rect>
+     <x>200</x>
+     <y>320</y>
+     <width>161</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">    QPushButton {
+		color: #facc15;
+        background-color: #3b82f6;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 6px 20px;
+    }
+    QPushButton:hover {
+        background-color: #cce4f3;
+    }</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="dictionary_15">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>320</y>
+     <width>161</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">    QPushButton {
+		color: #facc15;
+        background-color: #3b82f6;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 6px 20px;
+    }
+    QPushButton:hover {
+        background-color: #cce4f3;
+    }</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QTextEdit" name="label_10">
+   <property name="geometry">
+    <rect>
+     <x>170</x>
+     <y>10</y>
+     <width>221</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: white;
+border: 2px solid #333;
+border-radius: 15px;
+font-family: 'Poppins';
+font-size: 32px;
+color: #222;
+font-weight: bold;
+qproperty-alignment: 'AlignCenter';
+</string>
+   </property>
+   <property name="html">
+    <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Poppins'; font-size:32px; font-weight:600; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:32px;&quot;&gt;Từ Điển&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
